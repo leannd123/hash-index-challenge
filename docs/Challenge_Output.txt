@@ -1,0 +1,151 @@
+HASH-BASED INDEX AND COLLECTION ANALYZER
+Domain: software issue tickets
+
+Summary:
+Records indexed: 22
+Distinct categories: 4
+Distinct tags: 26
+Most frequent category: Bug
+Most frequent tag: java
+Average score: 4.77
+
+Primary index lookup:
+Lookup BUG 101 -> BUG 101 | Bug | Login fails on empty password | score 9.0 | tags [auth, java, login]
+Lookup BUG 999 -> not found (missing key handled)
+
+Duplicate-key demonstration:
+Add BUG 101 again -> rejected
+Size before: 22, after: 22
+Original kept: Login fails on empty password
+
+Insertion-order listing (LinkedHashSet):
+  FEAT 210 | Feature | Add dark mode | score 4.5 | tags [design, ui]
+  BUG 101 | Bug | Login fails on empty password | score 9.0 | tags [auth, java, login]
+  TASK 305 | Task | Upgrade build tools | score 3.0 | tags [build, java]
+  BUG 12 | Bug | Crash when saving empty file | score 8.5 | tags [java, storage]
+  DOC 40 | Documentation | Write install guide | score 2.0 | tags [docs, onboarding]
+  FEAT 215 | Feature | Export report to PDF | score 5.5 | tags [export, reports]
+  BUG 150 | Bug | Typo on settings page | score 1.5 | tags [text, ui]
+  TASK 301 | Task | Clean up unused imports | score 1.0 | tags [cleanup, java]
+  FEAT 220 | Feature | Search tickets by tag | score 6.0 | tags [search, tags]
+  DOC 41 | Documentation | Document the API | score 3.5 | tags [api, docs, java]
+  BUG 103 | Bug | Slow search on large lists | score 7.0 | tags [performance, search]
+  TASK 310 | Task | Add automated tests | score 6.5 | tags [java, testing]
+  BUG 104 | Bug | Report totals are wrong | score 8.0 | tags [math, reports]
+  FEAT 225 | Feature | Email notifications | score 5.0 | tags [email, notifications]
+  DOC 42 | Documentation | Update README | score 2.5 | tags [docs, onboarding]
+  BUG 111 | Bug | Login button misaligned | score 3.5 | tags [login, ui]
+  TASK 315 | Task | Review dependency licenses | score 2.0 | tags [build, legal]
+  FEAT 230 | Feature | Import tickets from CSV | score 5.5 | tags [export, import]
+  BUG 120 | Bug | Crash on invalid date | score 9.5 | tags [dates, java]
+  DOC 43 | Documentation | Add troubleshooting tips | score 3.0 | tags [docs, support]
+  TASK 320 | Task | Profile start-up time | score 4.0 | tags [java, performance]
+  FEAT 235 | Feature | Keyboard shortcuts | score 4.0 | tags [accessibility, ui]
+
+Sorted-key listing (TreeSet):
+  BUG 12 | Bug | Crash when saving empty file | score 8.5 | tags [java, storage]
+  BUG 101 | Bug | Login fails on empty password | score 9.0 | tags [auth, java, login]
+  BUG 103 | Bug | Slow search on large lists | score 7.0 | tags [performance, search]
+  BUG 104 | Bug | Report totals are wrong | score 8.0 | tags [math, reports]
+  BUG 111 | Bug | Login button misaligned | score 3.5 | tags [login, ui]
+  BUG 120 | Bug | Crash on invalid date | score 9.5 | tags [dates, java]
+  BUG 150 | Bug | Typo on settings page | score 1.5 | tags [text, ui]
+  DOC 40 | Documentation | Write install guide | score 2.0 | tags [docs, onboarding]
+  DOC 41 | Documentation | Document the API | score 3.5 | tags [api, docs, java]
+  DOC 42 | Documentation | Update README | score 2.5 | tags [docs, onboarding]
+  DOC 43 | Documentation | Add troubleshooting tips | score 3.0 | tags [docs, support]
+  FEAT 210 | Feature | Add dark mode | score 4.5 | tags [design, ui]
+  FEAT 215 | Feature | Export report to PDF | score 5.5 | tags [export, reports]
+  FEAT 220 | Feature | Search tickets by tag | score 6.0 | tags [search, tags]
+  FEAT 225 | Feature | Email notifications | score 5.0 | tags [email, notifications]
+  FEAT 230 | Feature | Import tickets from CSV | score 5.5 | tags [export, import]
+  FEAT 235 | Feature | Keyboard shortcuts | score 4.0 | tags [accessibility, ui]
+  TASK 301 | Task | Clean up unused imports | score 1.0 | tags [cleanup, java]
+  TASK 305 | Task | Upgrade build tools | score 3.0 | tags [build, java]
+  TASK 310 | Task | Add automated tests | score 6.5 | tags [java, testing]
+  TASK 315 | Task | Review dependency licenses | score 2.0 | tags [build, legal]
+  TASK 320 | Task | Profile start-up time | score 4.0 | tags [java, performance]
+
+Category counts:
+  Bug = 7
+  Documentation = 4
+  Feature = 6
+  Task = 5
+
+Tag counts:
+  accessibility = 1
+  api = 1
+  auth = 1
+  build = 2
+  cleanup = 1
+  dates = 1
+  design = 1
+  docs = 4
+  email = 1
+  export = 2
+  import = 1
+  java = 8
+  legal = 1
+  login = 2
+  math = 1
+  notifications = 1
+  onboarding = 2
+  performance = 2
+  reports = 2
+  search = 2
+  storage = 1
+  support = 1
+  tags = 1
+  testing = 1
+  text = 1
+  ui = 4
+
+Unique tags:
+[accessibility, api, auth, build, cleanup, dates, design, docs, email, export, import, java, legal, login, math, notifications, onboarding, performance, reports, search, storage, support, tags, testing, text, ui]
+
+Tag comparison: BUG 101 and TASK 310:
+Union:                [auth, java, login, testing]
+Intersection:         [java]
+Only first (101):     [auth, login]
+Only second (310):    [testing]
+Symmetric difference: [auth, login, testing]
+
+Highest and lowest scores:
+Highest: BUG 120 | Bug | Crash on invalid date | score 9.5 | tags [dates, java]
+Lowest:  TASK 301 | Task | Clean up unused imports | score 1.0 | tags [cleanup, java]
+
+Update and removal:
+Update BUG 104 -> true, size still 22
+Now: BUG 104 | Bug | Report totals are wrong (fixed and verified) | score 2.0 | tags [math, reports]
+Update BUG 999 -> false
+Remove TASK 315 -> true, size now 21
+Lookup TASK 315 -> not found
+Remove TASK 315 again -> false
+Distinct tags after removal: 25
+
+Invalid data is rejected:
+Blank prefix rejected: prefix must not be blank
+Number 0 rejected: number must be positive
+Score 11 rejected: score must be from 0.0 to 10.0
+
+Collection-choice explanation:
+1. Primary index (HashMap): a key's hash code selects a bucket and equals confirms
+   the exact key, so HashMap lookup, insertion and removal are expected O(1). The
+   complete RecordIndex add and remove are expected O(log n), because they also
+   update the TreeSet. RecordIndex lookup by key stays expected O(1).
+2. Tags (HashSet): a tag is either present or absent. A set rejects duplicates
+   automatically and tests membership in expected constant time.
+3. Insertion order (LinkedHashSet): HashMap and HashSet give no order guarantee.
+   A linked set also remembers the order keys were added.
+4. Sorted keys (TreeSet): a tree keeps keys in compareTo order, so sorted output
+   needs no separate sort step. Each add or remove costs O(log n).
+5. Unique keys, repeating values: a map holds one record per key, but many records
+   may share a category, a score or the same tags.
+6. Mutable key fields are unsafe: changing prefix or number after insertion would
+   change the hash code, and the entry could no longer be found. RecordKey is immutable.
+7. Lookup cost: expected O(1) with a good hash and controlled load; worst case O(n)
+   if many keys collide. TreeSet lookup is O(log n) regardless of hashing.
+8. If range queries became central (all tickets from BUG 100 to BUG 200), the primary
+   index would change to a TreeMap. Finding the start of a range with subMap or
+   floorKey is O(log n), but retrieving every matching record also takes time to
+   traverse them, so a range query costs O(log n + k) for k matching entries.
